@@ -1,6 +1,6 @@
 cask "myshare" do
-  version "0.1.0,51"
-  sha256 "85cf68e2b999c85a485de7ff543b9358f3c2f052871b7e798dd265bc9783e51f"
+  version "0.1.0,56"
+  sha256 "0a4131e81203073722a43617adf1d70adc4649ca8e25725f283b96c18881b314"
 
   url "https://github.com/klausencraft/homebrew-tap/releases/download/myshare-#{version.csv.first}-#{version.csv.second}/MyShare.zip"
   name "MyShare"
